@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="212" viewBox="0 0 440 212" fill="none" role="img" aria-label="JusTrace — DPDP Auditor">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="440" height="212" rx="12" fill="#080D19" />
+  <rect x="0.75" y="0.75" width="438.5" height="210.5" rx="11.25" stroke="#1E293B" stroke-width="1.5" fill="none" />
+  <rect x="1" y="1" width="438" height="3.5" rx="1.75" fill="#22D3EE" />
+
+  <!-- Top Row -->
+  <text x="22" y="28" fill="#22D3EE" font-size="10" font-weight="700" class="mono" letter-spacing="0.07em">01 // SECURITY &amp; COMPLIANCE</text>
+  <rect x="272" y="14" width="148" height="20" rx="10" fill="#111C30" stroke="#1E293B" stroke-width="1" />
+  <text x="346" y="27.5" text-anchor="middle" fill="#E2E8F0" font-size="9.5" font-weight="600" class="mono">66 COMMITS · 93 TESTS</text>
+
+  <!-- Title & Description -->
+  <text x="22" y="56" fill="#F8FAFC" font-size="17" font-weight="800" class="sans" letter-spacing="-0.01em">JusTrace — DPDP Auditor</text>
+  <text x="22" y="78" fill="#94A3B8" font-size="11.5" class="sans">Static behavioral privacy lineage &amp; India DPDP Act 2023 auditor.</text>
+  <text x="22" y="95" fill="#94A3B8" font-size="11.5" class="sans">20+ custom Semgrep AST rules feeding an interactive DAG graph.</text>
+
+  <!-- Mini Pipeline Strip -->
+  <rect x="22" y="114" width="396" height="42" rx="7" fill="#111C30" stroke="#1E293B" stroke-width="1" />
+  <text x="34" y="139" fill="#E2E8F0" font-size="10.5" class="mono">Repo ─▶ Semgrep AST ─▶ NetworkX ─▶ @xyflow DAG</text>
+
+  <!-- Stack Chips -->
+  <rect x="22" y="174" width="63.6" height="22" rx="5" fill="#0D1628" stroke="#1E293B" stroke-width="1" /><text x="53.8" y="188.5" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="600" class="mono">FastAPI</text><rect x="92.6" y="174" width="63.6" height="22" rx="5" fill="#0D1628" stroke="#1E293B" stroke-width="1" /><text x="124.4" y="188.5" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="600" class="mono">Semgrep</text><rect x="163.2" y="174" width="70.4" height="22" rx="5" fill="#0D1628" stroke="#1E293B" stroke-width="1" /><text x="198.4" y="188.5" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="600" class="mono">NetworkX</text><rect x="240.6" y="174" width="70.4" height="22" rx="5" fill="#0D1628" stroke="#1E293B" stroke-width="1" /><text x="275.8" y="188.5" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="600" class="mono">React 18</text><rect x="318.0" y="174" width="50.0" height="22" rx="5" fill="#0D1628" stroke="#1E293B" stroke-width="1" /><text x="343.0" y="188.5" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="600" class="mono">dagre</text>
+</svg>

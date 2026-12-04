@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="318" viewBox="0 0 900 318" fill="none" role="img" aria-label="Akhouri Prakhar — Building ideas into reality">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="205" viewBox="0 0 900 205" fill="none" role="img" aria-label="Akhouri Prakhar — Building ideas into reality">
   <defs>
-    <radialGradient id="bg-blue" cx="18%" cy="22%" r="62%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.03" />
+    <radialGradient id="bg-blue" cx="18%" cy="25%" r="65%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#080D19" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="bg-cyan" cx="84%" cy="78%" r="58%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14" />
-      <stop offset="60%" stop-color="#0891B2" stop-opacity="0.02" />
+    <radialGradient id="bg-cyan" cx="86%" cy="75%" r="60%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#080D19" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="frame-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -20,104 +18,50 @@
       <stop offset="62%" stop-color="#F8FAFC" />
       <stop offset="100%" stop-color="#22D3EE" />
     </linearGradient>
-    <linearGradient id="bar-1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#3B82F6" />
-    </linearGradient>
-    <linearGradient id="bar-2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" />
-      <stop offset="100%" stop-color="#A78BFA" />
-    </linearGradient>
-    <linearGradient id="bar-3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A78BFA" />
-      <stop offset="100%" stop-color="#22D3EE" />
-    </linearGradient>
     <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.8" fill="#94A3B8" fill-opacity="0.12" />
     </pattern>
   </defs>
-
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.85); } }
     @keyframes riseIn { 0% { opacity: 0; transform: translateY(6px); } 100% { opacity: 1; transform: translateY(0); } }
     .live-dot { animation: pulseDot 2.2s ease-in-out infinite; transform-origin: center; }
-    .hero-in { animation: riseIn 0.55s ease-out both; }
-    .p1 { animation: riseIn 0.55s ease-out 0.08s both; }
-    .p2 { animation: riseIn 0.55s ease-out 0.16s both; }
-    .p3 { animation: riseIn 0.55s ease-out 0.24s both; }
-    @media (prefers-reduced-motion: reduce) {
-      .live-dot, .hero-in, .p1, .p2, .p3 { animation: none !important; opacity: 1 !important; transform: none !important; }
-    }
+    .hero-in { animation: riseIn 0.5s ease-out both; }
+    @media (prefers-reduced-motion: reduce) { .live-dot, .hero-in { animation: none !important; opacity: 1 !important; transform: none !important; } }
   </style>
 
-  <!-- Canvas -->
-  <rect width="900" height="318" rx="16" fill="#080D19" />
-  <rect width="900" height="318" rx="16" fill="url(#dot-grid)" />
-  <circle cx="190" cy="80" r="220" fill="url(#bg-blue)" />
-  <circle cx="740" cy="230" r="210" fill="url(#bg-cyan)" />
-  <rect x="1" y="1" width="898" height="316" rx="15" stroke="url(#frame-stroke)" stroke-width="1.5" fill="none" />
+  <rect width="900" height="205" rx="16" fill="#080D19" />
+  <rect width="900" height="205" rx="16" fill="url(#dot-grid)" />
+  <circle cx="190" cy="60" r="200" fill="url(#bg-blue)" />
+  <circle cx="750" cy="150" r="190" fill="url(#bg-cyan)" />
+  <rect x="1" y="1" width="898" height="203" rx="15" stroke="url(#frame-stroke)" stroke-width="1.5" fill="none" />
 
   <!-- Top Telemetry Strip -->
-  <g transform="translate(32, 26)">
+  <g transform="translate(32, 24)">
     <rect width="544" height="24" rx="12" fill="#111C30" stroke="#1E293B" stroke-width="1" />
     <circle cx="14" cy="12" r="3.5" fill="#10B981" class="live-dot" />
     <text x="26" y="16" fill="#94A3B8" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.04em">
       ONLINE // <tspan fill="#F8FAFC">SWE &amp; DATA OPS INTERN @ ORCHVATE</tspan> · <tspan fill="#22D3EE">AWS BUILDER LEAD</tspan>
     </text>
-
     <g transform="translate(668, 0)">
       <rect width="168" height="24" rx="12" fill="#111C30" stroke="#1E293B" stroke-width="1" />
-      <text x="84" y="16" text-anchor="middle" fill="#A78BFA" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.04em">
-        SSTC BHILAI · 8.79 CPI
-      </text>
+      <text x="84" y="16" text-anchor="middle" fill="#A78BFA" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.04em">SSTC BHILAI · 8.79 CPI</text>
     </g>
   </g>
 
   <!-- Headline Block -->
-  <g transform="translate(32, 92)" class="hero-in">
-    <text x="0" y="0" fill="url(#title-grad)" font-size="36" font-weight="800" class="sans" letter-spacing="-0.03em">
-      Building ideas into reality.
-    </text>
-    <text x="0" y="28" fill="#94A3B8" font-size="13.5" font-weight="600" class="mono" letter-spacing="0.06em">
+  <g transform="translate(32, 96)" class="hero-in">
+    <text x="0" y="0" fill="url(#title-grad)" font-size="38" font-weight="800" class="sans" letter-spacing="-0.03em">Building ideas into reality.</text>
+    <text x="0" y="30" fill="#94A3B8" font-size="13.5" font-weight="600" class="mono" letter-spacing="0.06em">
       Code. Create. Deploy. Repeat. — <tspan fill="#22D3EE">Akhouri Prakhar</tspan>
     </text>
-    <text x="0" y="50" fill="#64748B" font-size="12.5" class="sans">
-      Full-stack &amp; security-focused builder shipping deterministic ASTs, offline-first edge PWAs &amp; Python data pipelines.
+    <text x="0" y="54" fill="#64748B" font-size="12.5" class="sans">
+      CSE '28 undergraduate building deterministic security ASTs, offline-first edge PWAs, and Python automation pipelines.
     </text>
-  </g>
-
-  <!-- 3 Engineering Pillars -->
-  <g transform="translate(32, 182)">
-    <!-- Card 1 -->
-    <g class="p1">
-      <rect x="0" y="0" width="268" height="106" rx="10" fill="#111C30" stroke="#1E293B" stroke-width="1" />
-      <rect x="0" y="0" width="268" height="3.5" rx="1.75" fill="url(#bar-1)" />
-      <text x="16" y="26" fill="#22D3EE" font-size="10.5" font-weight="700" class="mono" letter-spacing="0.06em">01 // SECURITY &amp; SYSTEMS</text>
-      <text x="16" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" class="sans">JusTrace &amp; AegisRansom-X</text>
-      <text x="16" y="68" fill="#94A3B8" font-size="11" class="sans">DPDP Semgrep AST lineage &amp; local ML</text>
-      <text x="16" y="85" fill="#94A3B8" font-size="11" class="sans">pre-encryption POSIX containment.</text>
-    </g>
-
-    <!-- Card 2 -->
-    <g class="p2">
-      <rect x="284" y="0" width="268" height="106" rx="10" fill="#111C30" stroke="#1E293B" stroke-width="1" />
-      <rect x="284" y="0" width="268" height="3.5" rx="1.75" fill="url(#bar-2)" />
-      <text x="300" y="26" fill="#3B82F6" font-size="10.5" font-weight="700" class="mono" letter-spacing="0.06em">02 // DATA OPS &amp; AUTOMATION</text>
-      <text x="300" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" class="sans">Python ETL &amp; Async Bots</text>
-      <text x="300" y="68" fill="#94A3B8" font-size="11" class="sans">3-point audit (151 staff @ Orchvate)</text>
-      <text x="300" y="85" fill="#94A3B8" font-size="11" class="sans">&amp; async Telegram price trackers.</text>
-    </g>
-
-    <!-- Card 3 -->
-    <g class="p3">
-      <rect x="568" y="0" width="268" height="106" rx="10" fill="#111C30" stroke="#1E293B" stroke-width="1" />
-      <rect x="568" y="0" width="268" height="3.5" rx="1.75" fill="url(#bar-3)" />
-      <text x="584" y="26" fill="#A78BFA" font-size="10.5" font-weight="700" class="mono" letter-spacing="0.06em">03 // EDGE &amp; COMMUNITY</text>
-      <text x="584" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" class="sans">Next.js 16 &amp; Offline PWAs</text>
-      <text x="584" y="68" fill="#94A3B8" font-size="11" class="sans">Cloudflare/Azure edge, 5 offline PWAs</text>
-      <text x="584" y="85" fill="#94A3B8" font-size="11" class="sans">&amp; AWS Student Community portal.</text>
-    </g>
+    <text x="0" y="76" fill="#94A3B8" font-size="11" class="mono">
+      <tspan fill="#10B981">★</tspan> 2nd Runner-Up HackBIOS 3.0 (70+ Teams)  ·  <tspan fill="#22D3EE">★</tspan> 1st Prize MeitY UAV Bootcamp (IIT Bhilai)  ·  <tspan fill="#A78BFA">★</tspan> 11+ Shipped Systems
+    </text>
   </g>
 </svg>
