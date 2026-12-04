@@ -1,8 +1,14 @@
 <div align="center">
   <img src="./assets/hero.svg" alt="Akhouri Prakhar — Building ideas into reality" width="100%" />
+  <br /><br />
+  <img src="./assets/focus-carousel.svg" alt="Neo-Terminal Identity &amp; Active Engineering Focus Carousel" width="100%" />
 </div>
 
 <br />
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</div>
 
 ### 01 // Featured Engineering Showcase
 
@@ -97,18 +103,19 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
-### 03 // Workstation &amp; Telemetry
+### 03 // Live Telemetry &amp; Contribution Cadence
 
-<div align="center">
-  <img src="./assets/terminal.svg" alt="Akhouri Prakhar Neo-Terminal Workstation" width="100%" />
-  <br /><br />
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution Cityscape" width="100%" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-radar-dark.svg" />
-    <img src="./assets/lang-radar-light.svg" width="440" alt="Language Distribution Radar" />
+    <img src="./assets/lang-radar-light.svg" width="480" alt="Language Distribution Radar" />
   </picture>
 </p>
 

@@ -65,8 +65,8 @@ def fetch_github_languages(user: str, token: str | None) -> dict[str, int]:
 
 def render_radar(langs: list[tuple[str, int]], total_bytes: int, theme_name: str) -> str:
     t = THEMES[theme_name]
-    w, h = 440, 290
-    cx, cy, r_max = 155, 162, 82
+    w, h = 480, 290
+    cx, cy, r_max = 128, 162, 68
     n = len(langs)
     max_val = max(v for _, v in langs) or 1
 
@@ -118,10 +118,10 @@ def render_radar(langs: list[tuple[str, int]], total_bytes: int, theme_name: str
         col = bar_colors[idx % len(bar_colors)]
         bw = max(6, min(115, pct * 2.8))
         bars.append(
-            f'<text x="295" y="{y}" fill="{t["label"]}" font-size="11" font-weight="600" class="sans">{name}</text>'
-            f'<text x="418" y="{y}" text-anchor="end" fill="{t["sub"]}" font-size="10.5" class="mono">{pct:.1f}%</text>'
-            f'<rect x="295" y="{y + 6}" width="123" height="5" rx="2.5" fill="{t["surface"]}" />'
-            f'<rect x="295" y="{y + 6}" width="{bw:.1f}" height="5" rx="2.5" fill="{col}" />'
+            f'<text x="310" y="{y}" fill="{t["label"]}" font-size="11" font-weight="600" class="sans">{name}</text>'
+            f'<text x="458" y="{y}" text-anchor="end" fill="{t["sub"]}" font-size="10.5" class="mono">{pct:.1f}%</text>'
+            f'<rect x="310" y="{y + 6}" width="148" height="5" rx="2.5" fill="{t["surface"]}" />'
+            f'<rect x="310" y="{y + 6}" width="{bw:.1f}" height="5" rx="2.5" fill="{col}" />'
         )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="Language Distribution Radar">
