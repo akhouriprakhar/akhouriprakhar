@@ -1,114 +1,108 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Akhouri Prakhar" width="100%" />
-  <br /><br />
-  <img src="./assets/ascii-portrait.svg" width="49.2%" alt="ASCII Portrait of Akhouri Prakhar" /><img src="./assets/terminal.svg" width="49.2%" alt="Workstation &amp; Engineering Profile" />
-</div>
+
+<img src="./assets/portrait.svg" width="280" alt="Akhouri Prakhar — dot-matrix portrait" />
+
+<br /><br />
+
+<a href="https://github.com/akhouriprakhar">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=580&lines=Akhouri+Prakhar;Security+Tooling+%26+Python+Systems;Full-Stack+Web+%26+Offline+PWAs;SWE+%26+Data+Ops+Intern+%40+Orchvate" alt="Akhouri Prakhar" />
+</a>
 
 <br />
 
-### Selected Projects
+<a href="https://www.linkedin.com/in/akhouriprakhar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:akprakhar29@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/akhouriprakhar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://x.com/akhouriprakhar"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+
+</div>
+
+---
+
+## `~/` whoami
+
+Hi, I'm **Akhouri Prakhar** (CSE '28 @ SSTC Bhilai, 8.79 CPI). I build deterministic security tooling, Python automation pipelines, and edge-first web apps.
+
+- **Working:** SWE & Data Ops Intern @ **Orchvate** · Tech Lead @ **AWS Student Builder Group (SSTC)**
+- **Building:** **[JusTrace](https://github.com/akhouriprakhar)** (DPDP static analyzer), **AegisRansom-X** (offline ransomware containment), and **[TRACE](https://github.com/akhouriprakhar/attendance-sstc)**
+- **Hackathons:** 2nd Runner-Up @ **HackBIOS 3.0** (70+ teams, VeyLance Sentinel AI) · 1st Prize Team Lead @ **MeitY UAV Bootcamp** (IIT Bhilai)
+- **Setup:** Apple Silicon M5 (macOS) & Linux Mint · Ghostty · C++ / Python / TypeScript
+
+<br />
 
 <div align="center">
-  <img src="./assets/projects/justrace.svg" width="49.2%" alt="JusTrace — DPDP Compliance Auditor" />
-  <img src="./assets/projects/aegisransom.svg" width="49.2%" alt="AegisRansom-X — Ransomware Containment" />
-  <br />
-  <img src="./assets/projects/veylance.svg" width="49.2%" alt="VeyLance Sentinel AI — Biometric Liveness" />
-  <img src="./assets/projects/orchvate-edge.svg" width="49.2%" alt="Orchvate &amp; Edge Systems" />
+
+## `~/` toolbox
+
+<img src="./assets/tech/cpp.svg" height="28" alt="C++" title="C++ — Data Structures &amp; Algorithms" />
+<img src="./assets/tech/python.svg" height="28" alt="Python" title="Python — FastAPI, Semgrep ASTs, Async Bots, pandas" />
+<img src="./assets/tech/typescript.svg" height="28" alt="TypeScript" title="TypeScript — React &amp; Next.js" />
+<img src="./assets/tech/javascript.svg" height="28" alt="JavaScript" title="JavaScript — PWAs &amp; Service Workers" />
+<img src="./assets/tech/java.svg" height="28" alt="Java" title="Java — JavaFX &amp; OOP" />
+<img src="./assets/tech/react.svg" height="28" alt="React" title="React 18/19" />
+<img src="./assets/tech/nextjs.svg" height="28" alt="Next.js" title="Next.js 16" />
+<img src="./assets/tech/fastapi.svg" height="28" alt="FastAPI" title="FastAPI" />
+<img src="./assets/tech/semgrep.svg" height="28" alt="Semgrep" title="Semgrep AST Rules" />
+<img src="./assets/tech/tailwind.svg" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
+<br />
+<img src="./assets/tech/postgresql.svg" height="28" alt="PostgreSQL" title="PostgreSQL" />
+<img src="./assets/tech/sqlite.svg" height="28" alt="SQLite" title="SQLite (WAL Mode)" />
+<img src="./assets/tech/pandas.svg" height="28" alt="pandas" title="pandas" />
+<img src="./assets/tech/scikitlearn.svg" height="28" alt="scikit-learn" title="scikit-learn" />
+<img src="./assets/tech/aws.svg" height="28" alt="AWS" title="AWS" />
+<img src="./assets/tech/azure.svg" height="28" alt="Azure" title="Azure Static Web Apps" />
+<img src="./assets/tech/cloudflare.svg" height="28" alt="Cloudflare" title="Cloudflare Pages" />
+<img src="./assets/tech/docker.svg" height="28" alt="Docker" title="Docker" />
+<img src="./assets/tech/git.svg" height="28" alt="Git" title="Git" />
+<img src="./assets/tech/linux.svg" height="28" alt="Linux" title="Linux &amp; macOS CLI" />
+
 </div>
 
-<details>
-  <summary><strong>More Projects &amp; Benchmarks</strong></summary>
-  <br />
-  <ul>
-    <li><strong>Async E-Commerce Price Monitor Bot (<code>price-monitor-bot</code> · 24 commits):</strong> Python 3.11+ Telegram bot (<code>python-telegram-bot</code>, <code>aiosqlite</code> WAL mode, <code>httpx</code>, <code>matplotlib</code>) tracking Amazon.in, Flipkart &amp; Myntra.</li>
-    <li><strong>Airline Boarding System (<code>AirlineBoardingSystem</code> · 58 commits):</strong> JavaFX self-service kiosk &amp; admin dashboard backed by MySQL, HikariCP, and ZXing.</li>
-    <li><strong>Offline-First PWAs:</strong> <em>TRACE</em> (<a href="https://github.com/akhouriprakhar/attendance-sstc"><code>attendance-sstc</code></a>), <em>MessMate NEXT</em>, <em>Rasoi Bhandar</em>, <em>ExpenseVault</em>, and <em>JalVitt Tracker</em>.</li>
-    <li><strong>Red String (SIH PS-26189):</strong> Criminal network entity-resolution &amp; graph analytics architecture.</li>
-    <li><strong>MeitY Autonomous UAV Bootcamp (IIT Bhilai, Feb 2026):</strong> 1st Prize Team Lead.</li>
-  </ul>
-</details>
+---
 
-<br />
+<div align="center">
 
-### Technical Stack
-
-<sub><em>Hover any badge to inspect usage context.</em></sub>
+## `~/` radar
 
 <table>
-  <tr>
-    <td width="190"><strong>Languages &amp; Core</strong></td>
-    <td>
-      <img src="./assets/tech/cpp.svg" height="27" alt="C++" title="C++ — Data Structures, Algorithms &amp; GATE CS" />
-      <img src="./assets/tech/python.svg" height="27" alt="Python" title="Python — FastAPI, Semgrep ASTs, Async Bots, pandas/openpyxl &amp; ML" />
-      <img src="./assets/tech/typescript.svg" height="27" alt="TypeScript" title="TypeScript — React 18/19, Next.js 16 &amp; @xyflow/react" />
-      <img src="./assets/tech/javascript.svg" height="27" alt="JavaScript" title="JavaScript (ES6+) — Offline-First PWAs &amp; Service Workers" />
-      <img src="./assets/tech/java.svg" height="27" alt="Java" title="Java — Object-Oriented Design, JavaFX &amp; Maven" />
-      <img src="./assets/tech/c.svg" height="27" alt="C" title="C — Systems Programming Fundamentals" />
-      <img src="./assets/tech/bash.svg" height="27" alt="Bash / Zsh" title="Bash &amp; Zsh — Shell Automation &amp; CLI Workflows" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frontend &amp; Edge Web</strong></td>
-    <td>
-      <img src="./assets/tech/react.svg" height="27" alt="React" title="React 18/19 — Component Systems &amp; Vite" />
-      <img src="./assets/tech/nextjs.svg" height="27" alt="Next.js 16" title="Next.js 16 — App Router, SSR/SSG &amp; Technical SEO" />
-      <img src="./assets/tech/vite.svg" height="27" alt="Vite" title="Vite — Fast HMR Bundling" />
-      <img src="./assets/tech/tailwind.svg" height="27" alt="Tailwind CSS" title="Tailwind CSS v4 — Responsive Styling" />
-      <img src="./assets/tech/pwa.svg" height="27" alt="PWA / SW" title="Progressive Web Apps — Service Workers &amp; Offline Caching" />
-      <img src="./assets/tech/html5.svg" height="27" alt="HTML5" title="HTML5 — Semantic Markup &amp; Accessibility" />
-      <img src="./assets/tech/css.svg" height="27" alt="CSS3" title="CSS3 — Grid, Flexbox &amp; Animations" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend, Security &amp; ML</strong></td>
-    <td>
-      <img src="./assets/tech/fastapi.svg" height="27" alt="FastAPI" title="FastAPI — Async Python APIs &amp; WebSockets" />
-      <img src="./assets/tech/semgrep.svg" height="27" alt="Semgrep AST" title="Semgrep AST — Custom YAML Compliance Rules" />
-      <img src="./assets/tech/pandas.svg" height="27" alt="pandas" title="pandas — Tabular Auditing &amp; ETL" />
-      <img src="./assets/tech/numpy.svg" height="27" alt="NumPy" title="NumPy — Vectorized Computing" />
-      <img src="./assets/tech/scikitlearn.svg" height="27" alt="scikit-learn" title="scikit-learn — Isolation Forest Anomaly Detection" />
-      <img src="./assets/tech/postman.svg" height="27" alt="Postman" title="Postman — API Testing" />
-      <img src="./assets/tech/n8n.svg" height="27" alt="n8n" title="n8n — Workflow Automation" />
-      <img src="./assets/tech/nodejs.svg" height="27" alt="Node.js (Exploring)" title="Node.js (Exploring)" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Data, Cloud &amp; DevOps</strong></td>
-    <td>
-      <img src="./assets/tech/postgresql.svg" height="27" alt="PostgreSQL" title="PostgreSQL — Relational Schemas" />
-      <img src="./assets/tech/sqlite.svg" height="27" alt="SQLite" title="SQLite / aiosqlite (WAL Mode)" />
-      <img src="./assets/tech/aws.svg" height="27" alt="AWS" title="AWS — EC2, Route 53 DNS &amp; Student Builder Lead" />
-      <img src="./assets/tech/azure.svg" height="27" alt="Azure SWA" title="Azure Static Web Apps — Staging Pipelines" />
-      <img src="./assets/tech/cloudflare.svg" height="27" alt="Cloudflare Pages" title="Cloudflare Pages — Edge CDN Hosting" />
-      <img src="./assets/tech/docker.svg" height="27" alt="Docker" title="Docker &amp; Compose" />
-      <img src="./assets/tech/git.svg" height="27" alt="Git" title="Git — Version Control" />
-      <img src="./assets/tech/githubactions.svg" height="27" alt="GitHub Actions" title="GitHub Actions — CI &amp; Telemetry" />
-      <img src="./assets/tech/linux.svg" height="27" alt="Linux Mint" title="Linux Mint &amp; macOS" />
-      <img src="./assets/tech/redis.svg" height="27" alt="Redis (Exploring)" title="Redis (Exploring)" />
-    </td>
-  </tr>
+<tr>
+<td width="50%" align="center" valign="middle">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-skills-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/radar-skills-light.svg" />
+  <img src="./assets/radar-skills-dark.svg" width="380" alt="Engineering focus radar" />
+</picture>
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/radar-langs-light.svg" />
+  <img src="./assets/radar-langs-dark.svg" width="380" alt="Language distribution radar" />
+</picture>
+
+</td>
+</tr>
 </table>
 
-<br />
+</div>
 
-### Activity &amp; Telemetry
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake Animation" />
-  </picture>
-</p>
+<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-radar-dark.svg" />
-    <img src="./assets/lang-radar-light.svg" width="480" alt="Language Distribution Radar" />
-  </picture>
-</p>
+## `~/` contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+</picture>
+
+<br /><br />
 
 <!-- cool-readme:start -->
-<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/cards/weekly-dark.svg">
@@ -121,26 +115,30 @@
 </p>
 <!-- cool-readme:end -->
 
-<br />
+</div>
 
-### Connect
+---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/akhouriprakhar" target="_blank" title="LinkedIn">
-    <img src="./assets/linkedin.svg" height="36" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/akhouriprakhar" target="_blank" title="GitHub">
-    <img src="./assets/github.svg" height="36" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/akhouriprakhar" target="_blank" title="X">
-    <img src="./assets/x.svg" height="36" alt="X" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:akprakhar29@gmail.com" title="Email (akprakhar29@gmail.com)">
-    <img src="./assets/email.svg" height="36" alt="Email" />
-  </a>
-  <br /><br />
-  <img src="./assets/footer.svg" alt="Always building. Always evolving." width="100%" />
+
+## `~/` selected work
+
+| project | what it does | stack |
+|---|---|---|
+| **JusTrace** | Static DPDP Act 2023 &amp; Rules 2025 privacy lineage auditor (20+ Semgrep rules, 93 tests) | `FastAPI` `Semgrep` `NetworkX` `React` `@xyflow/react` |
+| **AegisRansom-X** | Offline ransomware early warning &amp; POSIX `SIGSTOP` containment (Hack-a-Sol 5.0, 52 tests) | `Python` `scikit-learn` `FastAPI` `Ollama` `Docker` |
+| **VeyLance Sentinel AI** | Real-time deepfake &amp; biometric liveness verification (2nd Runner-Up, HackBIOS 3.0) | `Python` `Computer Vision` `Web App` |
+| **[TRACE (`attendance-sstc`)](https://github.com/akhouriprakhar/attendance-sstc)** | Offline-first attendance tracking PWA with LocalStorage recovery | `TypeScript` `React` `Vite` `PWA` |
+| **Price Monitor Bot** | Async Telegram e-commerce price tracker for Amazon, Flipkart &amp; Myntra | `Python` `aiosqlite` `httpx` `matplotlib` |
+| **Orchvate Pipelines** | Automated workbook audit across 151 staff &amp; trainees + React 19 / Azure SWA web | `Python` `pandas` `openpyxl` `React 19` `Azure` |
+| **Airline Boarding System** | Self-service check-in kiosk &amp; admin dashboard (58 commits) | `Java` `JavaFX` `MySQL` `ZXing` |
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Always building. Always evolving.</sub>
+
 </div>
