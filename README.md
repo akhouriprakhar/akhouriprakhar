@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/hero.svg" alt="Akhouri Prakhar — Building ideas into reality" width="100%" />
   <br /><br />
-  <img src="./assets/focus-carousel.svg" alt="Neo-Terminal Identity &amp; Active Engineering Focus Carousel" width="100%" />
+  <img src="./assets/ascii-portrait.svg" width="49.2%" alt="Animated Keyboard-Character ASCII Facial Portrait of Akhouri Prakhar" /><img src="./assets/specs-3d.svg" width="49.2%" alt="3D Isometric Core &amp; Workstation Specs" />
 </div>
 
 <br />
@@ -13,11 +13,11 @@
 ### 01 // Featured Engineering Showcase
 
 <div align="center">
-  <img src="./assets/projects/justrace.svg" width="49%" alt="JusTrace — DPDP Compliance & Privacy Lineage Auditor" />
-  <img src="./assets/projects/aegisransom.svg" width="49%" alt="AegisRansom-X — Offline Ransomware Containment" />
+  <img src="./assets/projects/justrace.svg" width="49.2%" alt="JusTrace — DPDP Compliance & Privacy Lineage Auditor" />
+  <img src="./assets/projects/aegisransom.svg" width="49.2%" alt="AegisRansom-X — Offline Ransomware Containment" />
   <br />
-  <img src="./assets/projects/veylance.svg" width="49%" alt="VeyLance Sentinel AI — Deepfake & Liveness Verification" />
-  <img src="./assets/projects/orchvate-edge.svg" width="49%" alt="Orchvate Pipelines & Production Edge Systems" />
+  <img src="./assets/projects/veylance.svg" width="49.2%" alt="VeyLance Sentinel AI — Deepfake & Liveness Verification" />
+  <img src="./assets/projects/orchvate-edge.svg" width="49.2%" alt="Orchvate Pipelines & Production Edge Systems" />
 </div>
 
 <details>
@@ -103,7 +103,11 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
-### 03 // Live Telemetry &amp; Contribution Cadence
+### 03 // Neo-Terminal, Focus &amp; Live Telemetry
+
+<div align="center">
+  <img src="./assets/focus-carousel.svg" alt="Neo-Terminal Identity &amp; Active Engineering Focus Carousel" width="100%" />
+</div>
 
 <p align="center">
   <picture>
