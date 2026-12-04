@@ -1,50 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" fill="none" role="img" aria-label="Akhouri Prakhar Neo-Terminal Identity">
-  <defs>
-    <linearGradient id="term-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#334155" />
-      <stop offset="50%" stop-color="#1E293B" />
-      <stop offset="100%" stop-color="#0F172A" />
-    </linearGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#22D3EE" stroke-opacity="0.02" stroke-width="1" />
-    </pattern>
-  </defs>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300" fill="none" role="img" aria-label="Workstation and Engineering Profile">
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 12px; }
-    .k { fill: #64748B; font-weight: 600; }
-    .v { fill: #F8FAFC; }
-    .c { fill: #22D3EE; }
-    .b { fill: #3B82F6; }
-    .p { fill: #A78BFA; }
-    .g { fill: #10B981; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; }
+    .k { fill: #8B949E; }
+    .v { fill: #E6EDF3; }
+    .acc { fill: #58A6FF; }
+    .grn { fill: #3FB950; }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    .cur { animation: blink 1s infinite; fill: #22D3EE; font-weight: 700; }
+    .cur { animation: blink 1s infinite; fill: #58A6FF; }
     @media (prefers-reduced-motion: reduce) { .cur { animation: none !important; opacity: 1 !important; } }
   </style>
+  <rect width="440" height="300" rx="12" fill="#0D1117" />
+  <rect x="0.75" y="0.75" width="438.5" height="298.5" rx="11.25" stroke="#30363D" stroke-width="1.5" fill="none" />
+  <path d="M 1 12 Q 1 1 12 1 L 428 1 Q 439 1 439 12 L 439 34 L 1 34 Z" fill="#161B22" />
+  <line x1="1" y1="34" x2="439" y2="34" stroke="#30363D" stroke-width="1" />
+  <circle cx="18" cy="17.5" r="4.5" fill="#FF5F56" />
+  <circle cx="33" cy="17.5" r="4.5" fill="#FFBD2E" />
+  <circle cx="48" cy="17.5" r="4.5" fill="#27C93F" />
+  <text x="220" y="21" text-anchor="middle" fill="#8B949E" font-size="10.5" class="mono">prakhar@m5-air — zsh</text>
 
-  <rect width="900" height="222" rx="12" fill="#080D19" />
-  <rect width="900" height="222" rx="12" fill="url(#scan)" />
-  <rect x="1" y="1" width="898" height="220" rx="11" stroke="url(#term-border)" stroke-width="1.5" fill="none" />
+  <g transform="translate(22, 62)">
+    <text x="0" y="0" class="mono"><tspan class="grn">$</tspan> <tspan class="v">cat profile.yml</tspan></text>
 
-  <!-- Chrome -->
-  <path d="M 1 12 Q 1 1 12 1 L 888 1 Q 899 1 899 12 L 899 34 L 1 34 Z" fill="#111C30" />
-  <line x1="1" y1="34" x2="899" y2="34" stroke="#1E293B" stroke-width="1" />
-  <circle cx="22" cy="17.5" r="5" fill="#EF4444" />
-  <circle cx="38" cy="17.5" r="5" fill="#F59E0B" />
-  <circle cx="54" cy="17.5" r="5" fill="#10B981" />
-  <text x="450" y="21.5" text-anchor="middle" fill="#94A3B8" font-size="11" class="mono">prakhar@m5-air — zsh — ./whoami --architecture</text>
-  <text x="876" y="21.5" text-anchor="end" fill="#22D3EE" font-size="10" class="mono">TTY01</text>
+    <text x="0" y="28" class="mono"><tspan class="k">name:      </tspan><tspan class="v">Akhouri Prakhar</tspan></text>
+    <text x="0" y="50" class="mono"><tspan class="k">degree:    </tspan><tspan class="v">B.Tech CSE '28 (8.79 CPI)</tspan></text>
+    <text x="0" y="72" class="mono"><tspan class="k">intern:    </tspan><tspan class="acc">Orchvate (SWE &amp; Data Ops)</tspan></text>
+    <text x="0" y="94" class="mono"><tspan class="k">community: </tspan><tspan class="v">AWS Student Builder Lead</tspan></text>
+    <text x="0" y="116" class="mono"><tspan class="k">focus:     </tspan><tspan class="v">Security ASTs · Python · Edge</tspan></text>
+    <text x="0" y="138" class="mono"><tspan class="k">os:        </tspan><tspan class="v">macOS M5 · Linux Mint</tspan></text>
+    <text x="0" y="160" class="mono"><tspan class="k">tools:     </tspan><tspan class="v">Ghostty · Docker · Ollama</tspan></text>
 
-  <g transform="translate(26, 58)">
-    <text x="0" y="0" class="mono"><tspan class="g" font-weight="700">➜</tspan> <tspan class="c">~/workspace</tspan> <tspan class="v">cat profile.json</tspan></text>
-
-    <text x="0" y="24" class="mono"><tspan class="k">IDENTITY   </tspan><tspan class="v" font-weight="700">Akhouri Prakhar</tspan> <tspan class="c">[Prakhar]</tspan> <tspan class="v">· B.Tech CSE Core ('28) @ SSTC Bhilai</tspan></text>
-    <text x="0" y="46" class="mono"><tspan class="k">ROLES      </tspan><tspan class="b" font-weight="600">SWE &amp; Data Ops Intern @ Orchvate</tspan> <tspan class="v">·</tspan> <tspan class="p" font-weight="600">Tech Lead @ AWS Student Builder SSTC</tspan></text>
-    <text x="0" y="68" class="mono"><tspan class="k">BENCHMARKS </tspan><tspan class="g">2nd Runner-Up HackBIOS 3.0 (70+ Teams)</tspan> <tspan class="v">·</tspan> <tspan class="c">1st Prize MeitY UAV Bootcamp (IIT Bhilai)</tspan></text>
-    <text x="0" y="90" class="mono"><tspan class="k">STACK      </tspan><tspan class="v">TypeScript · Python · C++ · React / Next.js · FastAPI · Semgrep AST · Docker</tspan></text>
-    <text x="0" y="112" class="mono"><tspan class="k">SYSTEMS    </tspan><tspan class="v">macOS (Apple Silicon) · Linux Mint · Ghostty · Local Ollama · Spec-Driven AI</tspan></text>
-
-    <text x="0" y="138" class="mono"><tspan class="g" font-weight="700">➜</tspan> <tspan fill="#94A3B8">"Always building. Always evolving."</tspan> <tspan class="cur">█</tspan></text>
+    <text x="0" y="196" class="mono"><tspan class="grn">$</tspan> <tspan class="k">_</tspan><tspan class="cur">█</tspan></text>
   </g>
 </svg>
