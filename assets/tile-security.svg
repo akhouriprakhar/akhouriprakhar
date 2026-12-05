@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="118" viewBox="0 0 300 118" fill="none" role="img" aria-label="JusTrace &amp; AegisRansom-X">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="3" y="3" width="294" height="112" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+  <rect x="18" y="18" width="3" height="12" rx="1.5" fill="#58A6FF" />
+  <text x="27" y="28" fill="#58A6FF" font-size="10" font-weight="700" class="mono" letter-spacing="0.06em">SECURITY &amp; ASTs</text>
+  <text x="18" y="54" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">JusTrace &amp; AegisRansom-X</text>
+  <text x="18" y="76" fill="#C9D1D9" font-size="12" font-weight="600" class="mono">145 passing tests</text>
+  <text x="18" y="96" fill="#8B949E" font-size="11" class="sans">DPDP Semgrep rules · POSIX SIGSTOP</text>
+</svg>

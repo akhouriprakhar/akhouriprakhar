@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="310" viewBox="0 0 460 310" fill="none" role="img" aria-label="Engineering Snapshot">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="460" height="310" rx="12" fill="#0D1117" />
+  <rect x="0.75" y="0.75" width="458.5" height="308.5" rx="11.25" stroke="#30363D" stroke-width="1.5" fill="none" />
+
+  <text x="24" y="34" fill="#39D353" font-size="11" font-weight="700" class="mono">engineering_snapshot.json</text>
+  <text x="24" y="58" fill="#F0F6FC" font-size="18" font-weight="700" class="sans">Verified Build Metrics</text>
+
+  <!-- 2x2 Metric Cells -->
+  <rect x="24" y="78" width="198" height="66" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="38" y="104" fill="#58A6FF" font-size="22" font-weight="800" class="mono">11+</text>
+  <text x="38" y="126" fill="#8B949E" font-size="11" class="sans">Active &amp; Private Repositories</text>
+
+  <rect x="236" y="78" width="200" height="66" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="250" y="104" fill="#39D353" font-size="22" font-weight="800" class="mono">145</text>
+  <text x="250" y="126" fill="#8B949E" font-size="11" class="sans">Automated Security Tests (JusTrace/Aegis)</text>
+
+  <rect x="24" y="156" width="198" height="66" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="38" y="182" fill="#F0F6FC" font-size="22" font-weight="800" class="mono">8.79</text>
+  <text x="38" y="204" fill="#8B949E" font-size="11" class="sans">B.Tech CSE CPI · SSTC '28</text>
+
+  <rect x="236" y="156" width="200" height="66" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="250" y="182" fill="#F0F6FC" font-size="22" font-weight="800" class="mono">151</text>
+  <text x="250" y="204" fill="#8B949E" font-size="11" class="sans">Records Audited @ Orchvate</text>
+
+  <!-- Environment Bar -->
+  <rect x="24" y="236" width="412" height="50" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="38" y="257" fill="#C9D1D9" font-size="11.5" font-weight="600" class="mono">Workstation: Apple Silicon M5 · Linux Mint</text>
+  <text x="38" y="274" fill="#8B949E" font-size="11" class="sans">Ghostty · Semgrep AST · Local Ollama · Docker</text>
+</svg>

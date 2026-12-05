@@ -1,34 +1,83 @@
 <div align="center">
-
-<img src="./assets/portrait.svg" width="280" alt="Akhouri Prakhar — dot-matrix portrait" />
-
-<br /><br />
-
-<a href="https://github.com/akhouriprakhar">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=580&lines=Akhouri+Prakhar;Security+Tooling+%26+Python+Systems;Full-Stack+Web+%26+Offline+PWAs;SWE+%26+Data+Ops+Intern+%40+Orchvate" alt="Akhouri Prakhar" />
-</a>
+<img src="./assets/hero.svg" width="100%" alt="Akhouri Prakhar — Software Engineering, Security Tooling & Automation" /><br />
+<img src="./assets/tile-security.svg" width="33.333%" alt="Security &amp; ASTs: JusTrace &amp; AegisRansom-X" /><img src="./assets/tile-data.svg" width="33.333%" alt="Data &amp; Automation: Orchvate &amp; Bots" /><img src="./assets/tile-edge.svg" width="33.333%" alt="Edge &amp; Systems: Next.js 16 &amp; PWAs" />
+</div>
 
 <br />
 
-<a href="https://www.linkedin.com/in/akhouriprakhar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:akprakhar29@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/akhouriprakhar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://x.com/akhouriprakhar"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-
+<div align="center">
+  <a href="https://www.linkedin.com/in/akhouriprakhar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akprakhar29@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/akhouriprakhar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://x.com/akhouriprakhar"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </div>
 
 ---
 
-## `~/` whoami
+## `~/` identity &amp; snapshot
 
-Hi, I'm **Akhouri Prakhar** (CSE '28 @ SSTC Bhilai, 8.79 CPI). I build deterministic security tooling, Python automation pipelines, and edge-first web apps.
+<table>
+<tr>
+<td width="42%" align="center" valign="middle">
+  <img src="./assets/portrait.svg" width="270" alt="Akhouri Prakhar — dot-matrix portrait" />
+</td>
+<td width="58%" align="center" valign="middle">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-card-light.svg" />
+    <img src="./assets/stats-card-dark.svg" width="100%" alt="Verified Engineering Snapshot" />
+  </picture>
+</td>
+</tr>
+</table>
 
-- **Working:** SWE & Data Ops Intern @ **Orchvate** · Tech Lead @ **AWS Student Builder Group (SSTC)**
-- **Building:** **[JusTrace](https://github.com/akhouriprakhar)** (DPDP static analyzer), **AegisRansom-X** (offline ransomware containment), and **[TRACE](https://github.com/akhouriprakhar/attendance-sstc)**
-- **Hackathons:** 2nd Runner-Up @ **HackBIOS 3.0** (70+ teams, VeyLance Sentinel AI) · 1st Prize Team Lead @ **MeitY UAV Bootcamp** (IIT Bhilai)
-- **Setup:** Apple Silicon M5 (macOS) & Linux Mint · Ghostty · C++ / Python / TypeScript
+---
 
-<br />
+## `~/` selected work
+
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <h3>JusTrace</h3>
+      <p>Code-level privacy lineage &amp; India DPDP Act 2023 / Rules 2025 compliance auditor.</p>
+      <p><strong>Why it matters:</strong> Replaces regex guesswork with 20+ deterministic Semgrep AST rules, NetworkX data-flow graphs, an interactive <code>@xyflow/react</code> DAG, and <strong>93 passing tests</strong>.</p>
+      <p><code>FastAPI</code> · <code>Semgrep</code> · <code>NetworkX</code> · <code>React 18</code> · <code>dagre</code></p>
+    </td>
+    <td width="46%" valign="top">
+      <h3>AegisRansom-X</h3>
+      <p>Offline ransomware early-warning &amp; pre-encryption containment built for Hack-a-Sol 5.0.</p>
+      <p><strong>Why it matters:</strong> Uses <code>watchdog</code> + local Isolation Forest ML to freeze anomalous processes via POSIX <code>SIGSTOP</code> (preserving forensic state) alongside <strong>52 passing tests</strong>.</p>
+      <p><code>Python</code> · <code>scikit-learn</code> · <code>FastAPI</code> · <code>Ollama</code> · <code>Docker</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" valign="top">
+      <h3>VeyLance Sentinel AI</h3>
+      <p>Real-time deepfake detection &amp; biometric liveness verification built in a 24h sprint.</p>
+      <p><strong>Why it matters:</strong> Finished <strong>2nd Runner-Up out of 70+ teams</strong> at HackBIOS 3.0 (Team TECHNICAL DEBT).</p>
+      <p><code>Python</code> · <code>Computer Vision</code> · <code>Web App</code></p>
+    </td>
+    <td width="54%" valign="top">
+      <h3>Orchvate &amp; Edge Systems</h3>
+      <p>Automated Python workbook auditing across 151 staff &amp; OJT trainees, React 19 corporate web, and offline-first edge PWAs.</p>
+      <p><strong>Why it matters:</strong> Eliminated manual payout reconciliation errors and shipped production web utilities including <a href="https://github.com/akhouriprakhar/attendance-sstc"><strong>TRACE</strong></a> and <em>MessMate NEXT</em>.</p>
+      <p><code>Python</code> · <code>pandas</code> · <code>openpyxl</code> · <code>Next.js 16</code> · <code>Azure SWA</code></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>More builds: Price Monitor Bot · Airline Boarding System · Red String (SIH) · MeitY UAV</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Async Price Monitor Bot:</strong> Python 3.11+ Telegram bot (<code>python-telegram-bot</code>, <code>aiosqlite</code> WAL mode, <code>httpx</code>, <code>matplotlib</code>) tracking Amazon.in, Flipkart &amp; Myntra (24 commits).</li>
+    <li><strong>Airline Boarding System:</strong> JavaFX self-service kiosk &amp; admin dashboard backed by MySQL, HikariCP, and ZXing (58 commits).</li>
+    <li><strong>Red String (SIH PS-26189):</strong> Criminal network entity-resolution &amp; graph analytics architecture.</li>
+    <li><strong>MeitY Autonomous UAV Bootcamp (IIT Bhilai):</strong> 1st Prize Team Lead for quadcopter assembly &amp; autonomous flight navigation.</li>
+  </ul>
+</details>
+
+---
 
 <div align="center">
 
@@ -62,38 +111,28 @@ Hi, I'm **Akhouri Prakhar** (CSE '28 @ SSTC Bhilai, 8.79 CPI). I build determini
 
 <div align="center">
 
-## `~/` radar
+## `~/` radar &amp; activity
 
 <table>
 <tr>
 <td width="50%" align="center" valign="middle">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-skills-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/radar-skills-light.svg" />
   <img src="./assets/radar-skills-dark.svg" width="380" alt="Engineering focus radar" />
 </picture>
-
 </td>
 <td width="50%" align="center" valign="middle">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-langs-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/radar-langs-light.svg" />
   <img src="./assets/radar-langs-dark.svg" width="380" alt="Language distribution radar" />
 </picture>
-
 </td>
 </tr>
 </table>
 
-</div>
-
----
-
-<div align="center">
-
-## `~/` contribution activity
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akhouriprakhar/akhouriprakhar/output/github-contribution-grid-snake-dark.svg" />
@@ -114,24 +153,6 @@ Hi, I'm **Akhouri Prakhar** (CSE '28 @ SSTC Bhilai, 8.79 CPI). I build determini
 </picture>
 </p>
 <!-- cool-readme:end -->
-
-</div>
-
----
-
-<div align="center">
-
-## `~/` selected work
-
-| project | what it does | stack |
-|---|---|---|
-| **JusTrace** | Static DPDP Act 2023 &amp; Rules 2025 privacy lineage auditor (20+ Semgrep rules, 93 tests) | `FastAPI` `Semgrep` `NetworkX` `React` `@xyflow/react` |
-| **AegisRansom-X** | Offline ransomware early warning &amp; POSIX `SIGSTOP` containment (Hack-a-Sol 5.0, 52 tests) | `Python` `scikit-learn` `FastAPI` `Ollama` `Docker` |
-| **VeyLance Sentinel AI** | Real-time deepfake &amp; biometric liveness verification (2nd Runner-Up, HackBIOS 3.0) | `Python` `Computer Vision` `Web App` |
-| **[TRACE (`attendance-sstc`)](https://github.com/akhouriprakhar/attendance-sstc)** | Offline-first attendance tracking PWA with LocalStorage recovery | `TypeScript` `React` `Vite` `PWA` |
-| **Price Monitor Bot** | Async Telegram e-commerce price tracker for Amazon, Flipkart &amp; Myntra | `Python` `aiosqlite` `httpx` `matplotlib` |
-| **Orchvate Pipelines** | Automated workbook audit across 151 staff &amp; trainees + React 19 / Azure SWA web | `Python` `pandas` `openpyxl` `React 19` `Azure` |
-| **Airline Boarding System** | Self-service check-in kiosk &amp; admin dashboard (58 commits) | `Java` `JavaFX` `MySQL` `ZXing` |
 
 </div>
 
